@@ -3,236 +3,330 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vidyasagar Karuturi - GenAI Engineer Portfolio</title>
+    <meta name="description" content="Vidyasagar Karuturi, GenAI Engineer and Data Scientist. LLM applications, RAG, agentic systems, guardrails and evaluation.">
+    <meta name="theme-color" content="#07070d">
+    <title>Vidyasagar Karuturi | GenAI Engineer &amp; Data Scientist</title>
 
-    <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header class="main-header">
-    <nav class="navbar">
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#summary">Summary</a></li>
+<!-- Ambient background layers -->
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="main-header" id="top">
+    <nav class="navbar" aria-label="Primary">
+        <a href="#home" class="logo" aria-label="Back to top">VK<span>.</span></a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+            <span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
             <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
     </nav>
 </header>
 
 <main>
 
-<!-- HOME -->
-<section id="home" class="section hero-section">
-    <div class="hero-content">
-        <img src="vidya_pic.jpeg" alt="Vidyasagar Karuturi" class="profile-pic">
-        <h1 class="fade-in">Vidyasagar Karuturi</h1>
-        <p class="tagline fade-in">GenAI Engineer & Data Scientist | Crafting Intelligent Solutions</p>
-
-        <div class="contact-info fade-in">
-            <a href="tel:+916309807183"><i class="fas fa-phone"></i> 6309807183</a>
-            <a href="mailto:karuturividyasagar@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-            <a href="https://www.linkedin.com/in/vidyasagar-karuturi-8b6441191/" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://medium.com/@karuturividyasagar" target="_blank"><i class="fab fa-medium"></i></a>
-            <a href="https://github.com/Vidyasagar786" target="_blank"><i class="fab fa-github"></i></a>
+<!-- HERO -->
+<section id="home" class="hero">
+    <canvas class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-grid">
+        <div class="hero-text">
+            <p class="eyebrow reveal"><span class="pulse-dot"></span> Available for AI/ML roles</p>
+            <h1 class="hero-name" aria-label="Vidyasagar Karuturi">
+                <span class="split" data-split>Vidyasagar</span>
+                <span class="split accent" data-split>Karuturi</span>
+            </h1>
+            <p class="tagline reveal">
+                <span class="typed" id="typed" aria-live="polite"></span><span class="caret">|</span>
+            </p>
+            <p class="hero-lede reveal">
+                3+ years building production AI and LLM systems in banking and enterprise SaaS, from OCR and document intelligence to guardrails, RAG and evaluation.
+            </p>
+            <div class="hero-actions reveal">
+                <a href="#projects" class="btn btn-primary magnetic">View my work <i class="fas fa-arrow-right"></i></a>
+                <a href="resume_dec.pdf" class="btn btn-ghost magnetic" download><i class="fas fa-download"></i> Resume</a>
+            </div>
+            <div class="socials reveal">
+                <a href="https://www.linkedin.com/in/vidyasagar-karuturi-8b6441191/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/Vidyasagar786" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://medium.com/@karuturividyasagar" target="_blank" rel="noopener" aria-label="Medium"><i class="fab fa-medium-m"></i></a>
+                <a href="mailto:karuturividyasagar@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
         </div>
+
+        <div class="hero-visual reveal">
+            <div class="orbit">
+                <div class="orbit-ring"></div>
+                <div class="orbit-ring r2"></div>
+                <div class="photo-wrap tilt-area">
+                    <img src="vidya_pic.jpeg" alt="Portrait of Vidyasagar Karuturi" class="profile-pic" width="800" height="800">
+                </div>
+                <span class="chip c1"><i class="fas fa-brain"></i> LLMs</span>
+                <span class="chip c2"><i class="fas fa-robot"></i> Agents</span>
+                <span class="chip c3"><i class="fas fa-shield-halved"></i> Guardrails</span>
+                <span class="chip c4"><i class="fas fa-database"></i> RAG</span>
+            </div>
+        </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll to about"><span></span></a>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Highlights">
+    <div class="stat reveal">
+        <span class="stat-num"><span data-count="3">0</span>+</span>
+        <span class="stat-label">Years building AI</span>
+    </div>
+    <div class="stat reveal">
+        <span class="stat-num"><span data-count="75">0</span>%</span>
+        <span class="stat-label">Efficiency gain, LayoutLM classifier</span>
+    </div>
+    <div class="stat reveal">
+        <span class="stat-num"><span data-count="90">0</span>%+</span>
+        <span class="stat-label">Query-to-SQL accuracy in testing</span>
+    </div>
+    <div class="stat reveal">
+        <span class="stat-num"><span data-count="70">0</span>%</span>
+        <span class="stat-label">Less manual analysis time</span>
     </div>
 </section>
 
-<!-- SUMMARY -->
-<section id="summary" class="section summary-section">
-    <div class="section-content">
-        <h2 class="section-title">Professional Summary</h2>
-        <p class="section-text">
-            3+ years experienced GenAI Engineer and Data Scientist with a proven track record in designing, developing, and deploying end-to-end AI/ML solutions at scale. Deep expertise in Large Language Models, skilled in model training, fine-tuning, and evaluation. Proficient in TensorFlow and PyTorch with strong MLOps practices. Demonstrated success in building scalable ML pipelines, deploying production-grade AI systems, and leveraging AWS for real-time AI applications.
+<!-- ABOUT -->
+<section id="about" class="section">
+    <div class="section-head reveal">
+        <span class="kicker">01 / About</span>
+        <h2>Engineering AI that holds up in production.</h2>
+    </div>
+    <div class="about-grid">
+        <p class="about-text reveal">
+            I'm a GenAI Engineer and Data Scientist with a track record of designing, deploying and evaluating end-to-end AI systems at scale. My work spans Large Language Models, fine-tuning, retrieval, and the guardrails and evaluation that make them safe to rely on.
         </p>
+        <p class="about-text reveal">
+            Right now I build document-automation pipelines for regulatory compliance at Standard Chartered Bank. Before that, I built Purple Fabric, an AI-native SaaS platform, at Intellect Design Arena.
+        </p>
+        <ul class="about-points reveal">
+            <li><i class="fas fa-check"></i> LLM guardrails: prompt injection, PII masking, toxicity</li>
+            <li><i class="fas fa-check"></i> Evaluation: LLM-as-a-judge, ROUGE-L, F1, citation validation</li>
+            <li><i class="fas fa-check"></i> Cloud and MLOps on AWS, Azure Databricks and Vertex AI</li>
+        </ul>
     </div>
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="section skills-section">
-    <div class="section-content">
-        <h2 class="section-title">Core Technical Skills</h2>
-        <div class="skills-grid">
-
-            <div class="skill-category">
-                <h3>Programming</h3>
-                <ul>
-                    <li>Python (NumPy, Pandas, Scikit-learn, Keras)</li>
-                    <li>SQL</li>
-                </ul>
-            </div>
-
-            <div class="skill-category">
-                <h3>Databases</h3>
-                <ul>
-                    <li>MongoDB</li>
-                    <li>MySQL</li>
-                </ul>
-            </div>
-
-            <div class="skill-category">
-                <h3>Machine Learning</h3>
-                <ul>
-                    <li>Supervised & Unsupervised Learning</li>
-                    <li>Model Optimization & Evaluation</li>
-                    <li>Pre/Post Processing</li>
-                </ul>
-            </div>
-
-            <div class="skill-category">
-                <h3>Deep Learning</h3>
-                <ul>
-                    <li>PyTorch, TensorFlow</li>
-                    <li>CNNs, LSTM, GRU</li>
-                </ul>
-            </div>
-
-            <div class="skill-category">
-                <h3>GenAI / NLP</h3>
-                <ul>
-                    <li>RAG, ReAct, Prompt Engineering</li>
-                    <li>NER, Summarization, Text Generation</li>
-                    <li>LangChain, LlamaIndex</li>
-                </ul>
-            </div>
-
-            <div class="skill-category">
-                <h3>LLMs</h3>
-                <ul>
-                    <li>LLaMA 2, GPT-4, Claude, Gemma</li>
-                </ul>
-            </div>
-
-            <div class="skill-category">
-                <h3>Backend</h3>
-                <ul>
-                    <li>FastAPI, Flask</li>
-                </ul>
-            </div>
-
-            <div class="skill-category">
-                <h3>Cloud & DevOps</h3>
-                <ul>
-                    <li>AWS (EC2, S3, Lambda, RDS, SageMaker)</li>
-                    <li>Docker, Kubernetes, Terraform</li>
-                    <li>Jenkins, Git</li>
-                </ul>
-            </div>
-
-            <div class="skill-category">
-                <h3>Tools</h3>
-                <ul>
-                    <li>VS Code, Jupyter, Tableau</li>
-                    <li>MLflow, Kibana, Langfuse</li>
-                    <li>Grafana, Jira, Azure DevOps</li>
-                </ul>
-            </div>
-
-        </div>
+<section id="skills" class="section">
+    <div class="section-head reveal">
+        <span class="kicker">02 / Skills</span>
+        <h2>The toolkit.</h2>
+    </div>
+    <div class="bento">
+        <article class="bento-card span-2 reveal">
+            <i class="fas fa-wand-magic-sparkles card-icon"></i>
+            <h3>LLMs &amp; GenAI</h3>
+            <p>RAG, ReAct, prompt engineering, LoRA and PEFT fine-tuning, multi-agent systems, and LLMs including LLaMA 2, GPT-4o and GPT-5.1, Claude and Gemma.</p>
+            <div class="tags"><span>RAG</span><span>ReAct</span><span>LoRA</span><span>Multi-agent</span><span>LangChain</span><span>LlamaIndex</span></div>
+        </article>
+        <article class="bento-card reveal">
+            <i class="fas fa-shield-halved card-icon"></i>
+            <h3>Guardrails &amp; Eval</h3>
+            <p>Prompt-injection detection, PII masking, toxic-content filtering, hallucination and citation checks.</p>
+        </article>
+        <article class="bento-card reveal">
+            <i class="fas fa-brain card-icon"></i>
+            <h3>Machine Learning</h3>
+            <p>Supervised and unsupervised learning, model optimization, pre- and post-processing.</p>
+        </article>
+        <article class="bento-card reveal">
+            <i class="fas fa-network-wired card-icon"></i>
+            <h3>Deep Learning</h3>
+            <p>PyTorch, TensorFlow, Keras. CNNs, LSTM, GRU, LayoutLM and YOLO for vision and documents.</p>
+        </article>
+        <article class="bento-card reveal">
+            <i class="fas fa-code card-icon"></i>
+            <h3>Programming &amp; Data</h3>
+            <p>Python (NumPy, Pandas, Scikit-learn), FastAPI, Flask, Django REST, SQL, MySQL, PostgreSQL, MongoDB.</p>
+        </article>
+        <article class="bento-card span-2 reveal">
+            <i class="fas fa-cloud card-icon"></i>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>AWS (EC2, S3, IAM, Lambda, RDS, SageMaker), Azure Databricks, Google Vertex AI, Docker, Kubernetes, Terraform, Jenkins, Git.</p>
+            <div class="tags"><span>AWS</span><span>Databricks</span><span>Vertex AI</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span></div>
+        </article>
+        <article class="bento-card reveal">
+            <i class="fas fa-chart-line card-icon"></i>
+            <h3>Observability</h3>
+            <p>MLflow, Langfuse, Grafana, Kibana, Tableau.</p>
+        </article>
     </div>
 </section>
 
 <!-- EXPERIENCE -->
-<section id="experience" class="section experience-section">
-    <div class="section-content">
-        <h2 class="section-title">Professional Experience</h2>
-
-        <div class="job-entry">
-            <h3>Machine Learning Engineer <span class="company">Standard Chartered Bank, Chennai</span></h3>
-            <p class="duration">Nov 2025 – Present</p>
-            <ul>
-                <li>Designed document classification and extraction pipelines using OCR.</li>
-                <li>Implemented YOLO-based signature detection.</li>
-                <li>Built CDV pipeline using POP codes for transaction validation and entity extraction.</li>
-            </ul>
-        </div>
-
-        <div class="job-entry">
-            <h3>Associate Consultant → Data Scientist Consultant <span class="company">Intellect Design Arena, Chennai</span></h3>
-            <p class="duration">Jun 2023 – Present</p>
-            <ul>
-                <li>Developed AI-native SaaS platform (Purple Fabric).</li>
-                <li>Built LLM guardrails for PII, prompt injection, and toxicity.</li>
-                <li>Created LayoutLM-based document intelligence system.</li>
-                <li>Reduced system errors from 6% to &lt;1%.</li>
-                <li>Designed LLM evaluation frameworks.</li>
-            </ul>
-        </div>
-
-        <div class="job-entry">
-            <h3>Cloud Intern <span class="company">LTI Mindtree</span></h3>
-            <p class="duration">Feb 2023 – Apr 2023</p>
-            <ul>
-                <li>Automated AWS infrastructure using Terraform.</li>
-                <li>Implemented cost optimization and security improvements.</li>
-            </ul>
-        </div>
-
+<section id="experience" class="section">
+    <div class="section-head reveal">
+        <span class="kicker">03 / Experience</span>
+        <h2>Where I've shipped.</h2>
     </div>
-</section>
-
-<!-- EDUCATION -->
-<section id="education" class="section education-section">
-    <div class="section-content">
-        <h2 class="section-title">Education</h2>
-
-        <div class="edu-entry">
-            <h3>B.Tech - Computer Science (Data Analytics)</h3>
-            <p>VIT Amaravati | CGPA: 8.05</p>
+    <div class="timeline">
+        <div class="job reveal">
+            <span class="job-dot"></span>
+            <div class="job-meta">Nov 2025 – Present</div>
+            <h3>Machine Learning Engineer</h3>
+            <p class="company">Standard Chartered Bank, Chennai</p>
+            <ul>
+                <li>Automated document classification and extraction for multi-region regulatory documents using Tesseract OCR and rule-based methods.</li>
+                <li>Implemented YOLO-based signature detection to improve verification accuracy.</li>
+                <li>Built a Cash Document Verification pipeline mapping POP codes to required documents, with LLM-based entity extraction and validation.</li>
+                <li>Architected a Cash Outward Telegraphic Transfer pipeline that cross-references documents against extracted barcodes, using Databricks and GPT-5.1.</li>
+            </ul>
         </div>
-
-        <div class="edu-entry">
-            <h3>Intermediate</h3>
-            <p>Narayana Junior College | CGPA: 9.5</p>
+        <div class="job reveal">
+            <span class="job-dot"></span>
+            <div class="job-meta">Jun 2023 – Oct 2025</div>
+            <h3>Associate Consultant → Data Scientist Consultant</h3>
+            <p class="company">Intellect Design Arena Pvt. Ltd., Chennai</p>
+            <ul>
+                <li>Architected Purple Fabric, an AI-native SaaS platform for intelligent search and automated workflows.</li>
+                <li>Built LLM guardrails for prompt injection, PII masking and toxic content using Llama 2 70B, GPT-4o, SetFit and AWS Comprehend.</li>
+                <li>Engineered citation backfilling to validate and attribute references in generated responses.</li>
+                <li>Created a LayoutLM-based document classification and extraction model, improving efficiency by 75%.</li>
+                <li>Reduced total system errors from 6% to under 1% within a quarter through automated error tracking and reporting.</li>
+                <li>Designed LLM benchmarking tools covering LLM-as-a-judge, ROUGE-L, fuzzy JSON matching and exact match.</li>
+            </ul>
         </div>
-
-        <div class="edu-entry">
-            <h3>Secondary Education</h3>
-            <p>St. Claret School | CGPA: 9.7</p>
+        <div class="job reveal">
+            <span class="job-dot"></span>
+            <div class="job-meta">Feb 2023 – Apr 2023</div>
+            <h3>Cloud Administration Intern</h3>
+            <p class="company">LTI Mindtree</p>
+            <ul>
+                <li>Automated AWS infrastructure provisioning with Terraform, and implemented security compliance and cost optimization.</li>
+            </ul>
         </div>
-
     </div>
 </section>
 
 <!-- PROJECTS -->
-<section id="projects" class="section projects-section">
-    <div class="section-content">
-        <h2 class="section-title">Projects</h2>
+<section id="projects" class="section">
+    <div class="section-head reveal">
+        <span class="kicker">04 / Projects</span>
+        <h2>Selected work.</h2>
+    </div>
+    <div class="project-grid">
+        <article class="project-card tilt reveal">
+            <div class="project-art art-1" aria-hidden="true">
+                <svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice">
+                    <g class="flow">
+                        <rect x="8" y="48" width="44" height="24" rx="6"/>
+                        <rect x="78" y="24" width="44" height="24" rx="6"/>
+                        <rect x="78" y="72" width="44" height="24" rx="6"/>
+                        <rect x="148" y="48" width="44" height="24" rx="6"/>
+                        <path d="M52 60 L78 36 M52 60 L78 84 M122 36 L148 60 M122 84 L148 60"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="project-body">
+                <span class="project-tag">Text-to-SQL · Viz</span>
+                <h3>Agentic Data Visualizer</h3>
+                <p>Converts natural-language questions into SQL and dynamic Plotly charts, with real-time schema extraction across a 15+ table SQLite database. Reached 90%+ query-to-SQL accuracy in testing and sandboxed execution of LLM-generated code.</p>
+                <div class="tags"><span>Python</span><span>LLMs</span><span>SQL</span><span>Plotly</span></div>
+            </div>
+        </article>
 
-        <div class="project-entry">
-            <h3>Agentic Data Visualizer</h3>
-            <p>AI system converting natural language queries into SQL and dynamic visualizations with 90%+ accuracy.</p>
+        <article class="project-card tilt reveal">
+            <div class="project-art art-2" aria-hidden="true">
+                <svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice">
+                    <g class="shield">
+                        <path d="M100 18 L140 34 L140 62 C140 84 122 98 100 106 C78 98 60 84 60 62 L60 34 Z"/>
+                        <path d="M86 62 L96 72 L116 50"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="project-body">
+                <span class="project-tag">Safety · LLM</span>
+                <h3>AI Guardrails System</h3>
+                <p>Safety layer for LLM applications: PII masking, prompt-injection detection and toxic-content filtering, built with Llama 2 70B, GPT-4o, SetFit and AWS Comprehend.</p>
+                <div class="tags"><span>Guardrails</span><span>PII</span><span>Prompt injection</span></div>
+            </div>
+        </article>
+
+        <article class="project-card tilt reveal">
+            <div class="project-art art-3" aria-hidden="true">
+                <svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice">
+                    <g class="doc">
+                        <rect x="62" y="18" width="76" height="90" rx="8"/>
+                        <line x1="76" y1="40" x2="124" y2="40"/>
+                        <line x1="76" y1="56" x2="124" y2="56"/>
+                        <line x1="76" y1="72" x2="108" y2="72"/>
+                        <rect class="scan" x="58" y="30" width="84" height="6" rx="3"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="project-body">
+                <span class="project-tag">Document AI</span>
+                <h3>Document Intelligence</h3>
+                <p>LayoutLM-based classification and extraction for emails and financial reports, improving efficiency by 75%.</p>
+                <div class="tags"><span>LayoutLM</span><span>OCR</span><span>YOLO</span></div>
+            </div>
+        </article>
+    </div>
+    <div class="reveal center-cta">
+        <a href="https://github.com/Vidyasagar786" target="_blank" rel="noopener" class="btn btn-ghost magnetic"><i class="fab fa-github"></i> More on GitHub</a>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+    <div class="section-head reveal">
+        <span class="kicker">05 / Education</span>
+        <h2>Foundations &amp; credentials.</h2>
+    </div>
+    <div class="edu-grid">
+        <div class="edu-card reveal">
+            <i class="fas fa-graduation-cap"></i>
+            <h3>B.Tech, Computer Science (Data Analytics)</h3>
+            <p>Vellore Institute of Technology, Amaravati · 2019 – 2023 · CGPA 8.05</p>
         </div>
-
-        <div class="project-entry">
-            <h3>AI Guardrails System</h3>
-            <p>Built safety systems for PII masking, prompt injection detection, and content filtering.</p>
+        <div class="edu-card reveal">
+            <i class="fas fa-award"></i>
+            <h3>Certifications</h3>
+            <ul>
+                <li>Microsoft Certified: Azure Data Scientist Associate</li>
+                <li>Microsoft Certified: Azure Fundamentals (AZ-900)</li>
+                <li>DeepLearning.AI (Coursera): Generative AI with LLMs</li>
+                <li>DeepLearning.AI (Coursera): Neural Networks and Deep Learning</li>
+            </ul>
         </div>
-
-        <div class="project-entry">
-            <h3>Document Intelligence</h3>
-            <p>LayoutLM-based classification system improving efficiency by 75%.</p>
+        <div class="edu-card reveal">
+            <i class="fas fa-trophy"></i>
+            <h3>Recognition</h3>
+            <p>Zero Defect Award, Q1 FY25, Intellect Design Arena.</p>
         </div>
-
     </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="section contact-section">
-    <div class="section-content">
-        <h2 class="section-title">Contact</h2>
-        <a href="mailto:karuturividyasagar@gmail.com" class="btn">
-            <i class="fas fa-envelope"></i> Send Email
-        </a>
+<section id="contact" class="section contact">
+    <div class="contact-inner reveal">
+        <span class="kicker">06 / Contact</span>
+        <h2>Let's build something <span class="accent">intelligent</span>.</h2>
+        <p>Open to AI/ML engineering roles and interesting collaborations.</p>
+        <div class="contact-actions">
+            <a href="mailto:karuturividyasagar@gmail.com" class="btn btn-primary magnetic"><i class="fas fa-envelope"></i> Say hello</a>
+            <button type="button" class="btn btn-ghost magnetic" id="copy-email"><i class="fas fa-copy"></i> <span>Copy email</span></button>
+        </div>
     </div>
 </section>
 
@@ -240,9 +334,9 @@
 
 <footer class="main-footer">
     <p>&copy; 2026 Vidyasagar Karuturi. All rights reserved.</p>
+    <a href="#top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
